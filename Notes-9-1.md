@@ -32,10 +32,15 @@ Cons: Complicated Cabling, Does not scale well
 
 Star Topology: All computers connect to one central device
 Pros: cable breaks only affect one node, nodes don't share a central node
+Cons: Uses a lot of cabling, if central device fails, network is down
+<img width="148" height="148" alt="image" src="https://github.com/user-attachments/assets/cb91e695-e257-44ac-9a85-e96c533a9a12" />
+
 
 Star Mesh Hybrid Topology:
 -Balance of efficiency and redundancy
 -Star is used to connect user devices
 -Backbone devices are Meshed
+<img width="270" height="148" alt="image" src="https://github.com/user-attachments/assets/5fc2b3d2-6e62-4d0c-98a0-f4d67e03bda2" />
+
 
 
