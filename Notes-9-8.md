@@ -5,7 +5,7 @@ Hubs are Layer 1 devices
 - only checks for active connection and does not check where it is supposed to go
 - forwards packets to al connected ports
 
-LAN Devices-Switches
+LAN Devices-Switches: 
 - Switches connect devices
 - They check who the packet is intended for
 
@@ -22,7 +22,7 @@ Switches Build tables
 
 Switches broadcast to each computer on the network if it is from a new computer.
 
-Switches
+Switches:
 -Layer 2 device
 -MAC address tables - filter or flood ethernet frames
 -Flood - ethernet broadcasts and unknown unicasts
