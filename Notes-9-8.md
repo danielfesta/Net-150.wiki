@@ -28,3 +28,9 @@ Switches
 -Flood - ethernet broadcasts and unknown unicasts
 -Unicast- Destination MAC address not in MAC address table
 
+Address resolution protocol:
+-Computers only know IP addresses, but NIC only picks up packets with their MAC addresses
+
+ARP:
+- Broadcasts for a matching ip and MAC
+- ARP Cache - stores recently resolved ip addresses
