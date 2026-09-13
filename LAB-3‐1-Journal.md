@@ -1,7 +1,9 @@
 A brief (one sentence) summary describing what you did in the lab.
+In this Lab we userd ARP broadcast to connect to another node on our LAN and find the MAC address of a node outside of our LAN.
 Any commands or instructions that you found useful and will need to use again in the future.
+ - sudo ip -s -s neigh flush all: clears ARP cache
+ - arp -d: clears ARP cache
+ - ip route show: Shows your ip and default gateway
 Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+ - I ran into no problems in this LAB
 
-Make sure to document among other things, how to dump your ARP cache in Linux (see videos from module 2) in Linux.  Make sure to reflect on this exercise as well.
-Optional, If you have administrator access to a Windows 10 system, can you figure out how to install Wireshark, dump your ARP cache, and capture the associated ARP traffic to and from your default gateway?  You will likely need to do this in following networking classes.
