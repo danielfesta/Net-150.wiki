@@ -7,5 +7,5 @@ NAT - Network Address Translation
 - Maps private to public I{P addresses efficiently
 
 VSLM Table:
-https://champlain.instructure.com/courses/2682962/files/401278589/download?download_frd=1 
+<img width="924" height="547" alt="{378480BB-A668-4E79-B505-FC4164B550C2}" src="https://github.com/user-attachments/assets/bfe50609-f894-4d96-851f-d2090fcf50ad" />
 
