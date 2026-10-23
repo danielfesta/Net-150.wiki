@@ -2,7 +2,7 @@ A brief (one sentence) summary describing what you did in the lab.
 - In this Lab I used ospf(Open Shortest Path First) to connect routers
 
 Any commands or instructions that you found useful and will need to use again in the future. 
-- network (network address) (wild card) area 0
+- network (network address) (wild card mask) area 0
 - router ospf 1
 - show ip route ospf
 - ip ospf neigbor
